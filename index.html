@@ -87,7 +87,7 @@
       "@type": "CollegeOrUniversity",
       "name": "Universidad Técnica Estatal de Quevedo (UTEQ)"
     },
-    "knowsAbout": ["C#", "C++", "Java", "Python", "R", "SQL Server", "PostgreSQL", "MySQL", "ChromaDB", "Redis", "Git"],
+    "knowsAbout": ["C#", "C++", "Java", "Python", "R", "SQL Server", "PostgreSQL", "MySQL", "ChromaDB", "Redis", "Git", "Tableau"],
     "sameAs": [
       "https://orcid.org/0009-0001-1112-0636",
       "https://github.com/AndySanchez2004"
@@ -202,7 +202,7 @@
           <div class="slider__track" id="slider-track" aria-live="off">
 
             <!-- Diapositiva 1 -->
-            <div class="slider__slide slider__slide--active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+            <div class="slider__slide slider__slide--active" role="group" aria-roledescription="diapositiva" aria-label="1 de 4">
               <figure class="media media--21x9 slider__media">
                 <img class="media__img" src="assets/img/slider/slide-1.webp" alt="Tres pantallas de la app Aristóteles y el Mundo Algebraico: inicio, mapa de las islas y perfil" width="2100" height="900" fetchpriority="high">
               </figure>
@@ -213,7 +213,7 @@
             </div>
 
             <!-- Diapositiva 2 -->
-            <div class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" aria-hidden="true">
+            <div class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 4" aria-hidden="true">
               <figure class="media media--21x9 slider__media">
                 <img class="media__img" src="assets/img/slider/slide-2.webp" alt="Ventana de chat de SAVI respondiendo sobre el modelo evaluativo del SGA con fuentes citadas" width="2100" height="900" loading="lazy">
               </figure>
@@ -224,15 +224,20 @@
             </div>
 
             <!-- Diapositiva 3 -->
-            <div class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" aria-hidden="true">
+            <div class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 4" aria-hidden="true">
               <figure class="media media--21x9 slider__media">
-                <!-- IMAGEN SLIDER 3 (stack generado con Gemini) · 21:9 · guárdala como assets/img/slider/slide-3.png y quita este comentario
-                <img class="media__img" src="assets/img/slider/slide-3.png" alt="Stack tecnológico de Andy: lenguajes, entornos de desarrollo y bases de datos" width="2100" height="900" loading="lazy">
-                -->
-                <div class="media__placeholder" aria-hidden="true">
-                  <i class="fa-solid fa-image media__icon"></i>
-                  <span class="media__ratio">21:9 · 2100 × 900 px</span>
-                </div>
+                <img class="media__img" src="assets/img/slider/slide-3.webp" alt="Dashboards de Tableau del proyecto Yogurt Fresh: riesgo de inactividad y desempeño de sucursales" width="2100" height="900" loading="lazy">
+              </figure>
+              <div class="slider__caption">
+                <h2 class="slider__title">Yogurt Fresh · Dashboards en Tableau</h2>
+                <p class="slider__text">Inteligencia de negocios: siete tableros gerenciales conectados a PostgreSQL.</p>
+              </div>
+            </div>
+
+            <!-- Diapositiva 4 -->
+            <div class="slider__slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 4" aria-hidden="true">
+              <figure class="media media--21x9 slider__media">
+                <img class="media__img" src="assets/img/slider/slide-4.webp" alt="Stack tecnológico de Andy: lenguajes, entornos de desarrollo y bases de datos" width="2100" height="900" loading="lazy">
               </figure>
               <div class="slider__caption">
                 <h2 class="slider__title">Stack técnico</h2>
@@ -254,6 +259,7 @@
             <button class="slider__dot slider__dot--active" type="button" aria-label="Ir a la diapositiva 1" aria-current="true"></button>
             <button class="slider__dot" type="button" aria-label="Ir a la diapositiva 2"></button>
             <button class="slider__dot" type="button" aria-label="Ir a la diapositiva 3"></button>
+            <button class="slider__dot" type="button" aria-label="Ir a la diapositiva 4"></button>
           </div>
           <button class="slider__btn" type="button" id="slider-next" aria-controls="slider-track" aria-label="Diapositiva siguiente">
             <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
@@ -436,6 +442,7 @@
               <li class="chip"><i class="fa-brands fa-github chip__icon" aria-hidden="true"></i> GitHub</li>
               <li class="chip"><i class="fa-brands fa-figma chip__icon" aria-hidden="true"></i> Figma</li>
               <li class="chip"><i class="fa-solid fa-robot chip__icon" aria-hidden="true"></i> Ollama</li>
+              <li class="chip"><i class="fa-solid fa-chart-column chip__icon" aria-hidden="true"></i> Tableau</li>
             </ul>
           </article>
 
@@ -451,7 +458,7 @@
         <header class="section__header reveal">
           <p class="section__eyebrow">04 · Trabajo</p>
           <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
-          <p class="section__lead">Trabajos académicos desarrollados en equipo.</p>
+          <p class="section__lead">Trabajos académicos desarrollados en equipo, con mi aporte en cada uno.</p>
         </header>
 
         <div class="projects__grid">
@@ -489,6 +496,22 @@
             </div>
           </article>
 
+          <article class="card reveal">
+            <figure class="media media--4x3 card__media">
+              <img class="media__img" src="assets/img/proyectos/proyecto-3.webp" alt="Dashboards de Tableau de Yogurt Fresh: segmentación RFM y portafolio con margen real" width="1200" height="900" loading="lazy">
+            </figure>
+            <div class="card__body">
+              <h3 class="card__title">Yogurt Fresh · Dashboards en Tableau</h3>
+              <p class="card__text">Proyecto de Inteligencia de Negocios para una empresa de yogur: siete dashboards gerenciales (merma, riesgo de inactividad, RFM, cesta de compra, portafolio, satisfacción y sucursales) conectados a un modelo dimensional en PostgreSQL. Mi parte: el desarrollo de los dashboards en Tableau.</p>
+              <ul class="card__tags" aria-label="Tecnologías">
+                <li class="card__tag">Tableau</li><li class="card__tag">PostgreSQL</li><li class="card__tag">BI</li>
+              </ul>
+            </div>
+            <div class="card__footer">
+              <a class="card__link" href="#galeria"><i class="fa-solid fa-images" aria-hidden="true"></i> Ver capturas<span class="sr-only">: Yogurt Fresh</span></a>
+            </div>
+          </article>
+
 
         </div>
       </div>
@@ -502,53 +525,43 @@
         <header class="section__header reveal">
           <p class="section__eyebrow">05 · Visual</p>
           <h2 class="section__title" id="galeria-titulo">Galería</h2>
-          <p class="section__lead">Capturas, eventos y momentos del trabajo en equipo.</p>
+          <p class="section__lead">Capturas de mis proyectos.</p>
         </header>
 
         <div class="gallery__grid">
           <figure class="gallery__item gallery__item--wide reveal">
             <div class="media media--16x9">
-              <!-- GALERÍA 1 · 16:9 · 1600 × 900 px
-              <img class="media__img" src="assets/img/galeria/galeria-1.webp" alt="Describe la imagen" width="1600" height="900" loading="lazy"> -->
-              <div class="media__placeholder" aria-hidden="true"><i class="fa-solid fa-image media__icon"></i><span class="media__ratio">16:9 · 1600 × 900 px</span></div>
+              <img class="media__img" src="assets/img/galeria/galeria-1.webp" alt="Dashboard de Tableau: riesgo de inactividad del cliente" width="1600" height="900" loading="lazy">
             </div>
-            <figcaption class="gallery__caption">Presentación de proyecto</figcaption>
+            <figcaption class="gallery__caption">Tableau · Riesgo de inactividad</figcaption>
           </figure>
 
           <figure class="gallery__item reveal">
             <div class="media media--1x1">
-              <!-- GALERÍA 2 · 1:1 · 800 × 800 px
-              <img class="media__img" src="assets/img/galeria/galeria-2.webp" alt="Describe la imagen" width="800" height="800" loading="lazy"> -->
-              <div class="media__placeholder" aria-hidden="true"><i class="fa-solid fa-image media__icon"></i><span class="media__ratio">1:1 · 800 × 800 px</span></div>
+              <img class="media__img" src="assets/img/galeria/galeria-2.webp" alt="Dashboard de Tableau: portafolio y margen real" width="800" height="800" loading="lazy">
             </div>
-            <figcaption class="gallery__caption">Trabajo en equipo</figcaption>
+            <figcaption class="gallery__caption">Tableau · Portafolio y margen</figcaption>
           </figure>
 
           <figure class="gallery__item reveal">
             <div class="media media--4x3">
-              <!-- GALERÍA 3 · 4:3 · 1200 × 900 px
-              <img class="media__img" src="assets/img/galeria/galeria-3.webp" alt="Describe la imagen" width="1200" height="900" loading="lazy"> -->
-              <div class="media__placeholder" aria-hidden="true"><i class="fa-solid fa-image media__icon"></i><span class="media__ratio">4:3 · 1200 × 900 px</span></div>
+              <img class="media__img" src="assets/img/galeria/galeria-3.webp" alt="Dashboard de Tableau: análisis de cesta y combos" width="1200" height="900" loading="lazy">
             </div>
-            <figcaption class="gallery__caption">Prototipo en Figma</figcaption>
+            <figcaption class="gallery__caption">Tableau · Cesta y combos</figcaption>
           </figure>
 
           <figure class="gallery__item reveal">
             <div class="media media--4x3">
-              <!-- GALERÍA 4 · 4:3 · 1200 × 900 px
-              <img class="media__img" src="assets/img/galeria/galeria-4.webp" alt="Describe la imagen" width="1200" height="900" loading="lazy"> -->
-              <div class="media__placeholder" aria-hidden="true"><i class="fa-solid fa-image media__icon"></i><span class="media__ratio">4:3 · 1200 × 900 px</span></div>
+              <img class="media__img" src="assets/img/galeria/galeria-4.webp" alt="Dashboard de Tableau: satisfacción y comportamiento posterior" width="1200" height="900" loading="lazy">
             </div>
-            <figcaption class="gallery__caption">Servidor de IA</figcaption>
+            <figcaption class="gallery__caption">Tableau · Satisfacción</figcaption>
           </figure>
 
           <figure class="gallery__item reveal">
             <div class="media media--1x1">
-              <!-- GALERÍA 5 · 1:1 · 800 × 800 px
-              <img class="media__img" src="assets/img/galeria/galeria-5.webp" alt="Describe la imagen" width="800" height="800" loading="lazy"> -->
-              <div class="media__placeholder" aria-hidden="true"><i class="fa-solid fa-image media__icon"></i><span class="media__ratio">1:1 · 800 × 800 px</span></div>
+              <img class="media__img" src="assets/img/galeria/galeria-5.webp" alt="SAVI respondiendo con fuentes citadas" width="800" height="800" loading="lazy">
             </div>
-            <figcaption class="gallery__caption">Pruebas de SAVI</figcaption>
+            <figcaption class="gallery__caption">SAVI · Respuesta con fuentes</figcaption>
           </figure>
         </div>
       </div>
