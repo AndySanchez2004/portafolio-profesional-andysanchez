@@ -27,35 +27,35 @@
 
 
 /* =====================================================================
-   01. PALETA DE COLORES (generada en Coolors)
-   https://coolors.co/0b1020-131b33-22d3ee-a78bfa-34f5c5-e8eef9
+   01. PALETA DE COLORES (generada en Coolors) · "Atardecer sintético"
+   https://coolors.co/0d0a14-181226-ff6b9a-ffb547-b8f35c-f5eefa
    ---------------------------------------------------------------------
-   #0B1020  Noche profunda   → fondo
-   #131B33  Azul espacial    → superficies / tarjetas
-   #22D3EE  Cian neón        → color primario
-   #A78BFA  Violeta eléctrico→ color secundario
-   #34F5C5  Menta digital    → acento
-   #E8EEF9  Blanco hielo     → texto
+   #0D0A14  Negro violáceo   → fondo
+   #181226  Púrpura noche    → superficies / tarjetas
+   #FF6B9A  Rosa neón        → color primario
+   #FFB547  Ámbar solar      → color secundario
+   #B8F35C  Lima eléctrica   → acento
+   #F5EEFA  Blanco lavanda   → texto
    Todos los textos sobre el fondo superan el contraste WCAG AA (4.5:1).
    ===================================================================== */
 :root {
   /* Colores */
-  --color-bg: #0B1020;
-  --color-surface: #131B33;
-  --color-surface-2: #1B2545;
-  --color-primary: #22D3EE;
-  --color-secondary: #A78BFA;
-  --color-accent: #34F5C5;
-  --color-text: #E8EEF9;
-  --color-muted: #A9B5CC;
-  --color-on-primary: #0B1020;
-  --color-border: rgba(34, 211, 238, 0.18);
-  --color-border-strong: rgba(34, 211, 238, 0.45);
-  --color-focus: #34F5C5;
+  --color-bg: #0D0A14;
+  --color-surface: #181226;
+  --color-surface-2: #231A36;
+  --color-primary: #FF6B9A;
+  --color-secondary: #FFB547;
+  --color-accent: #B8F35C;
+  --color-text: #F5EEFA;
+  --color-muted: #BDB2CC;
+  --color-on-primary: #0D0A14;
+  --color-border: rgba(255, 107, 154, 0.18);
+  --color-border-strong: rgba(255, 107, 154, 0.45);
+  --color-focus: #B8F35C;
 
   /* Degradados */
   --gradient-brand: linear-gradient(120deg, var(--color-primary), var(--color-secondary));
-  --gradient-surface: linear-gradient(160deg, rgba(27, 37, 69, 0.85), rgba(19, 27, 51, 0.85));
+  --gradient-surface: linear-gradient(160deg, rgba(35, 26, 54, 0.85), rgba(24, 18, 38, 0.85));
 
   /* Tipografía */
   --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
@@ -83,7 +83,7 @@
   --radius-lg: 1.5rem;
   --radius-pill: 999px;
   --shadow-card: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 0 1px var(--color-border-strong), 0 12px 40px -10px rgba(34, 211, 238, 0.35);
+  --shadow-glow: 0 0 0 1px var(--color-border-strong), 0 12px 40px -10px rgba(255, 107, 154, 0.35);
 
   /* Movimiento */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -149,7 +149,7 @@ button {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Fondo tecnológico: cuadrícula + halos de luz.
+/* Fondo tecnológico: matriz de puntos + halos de luz.
    Está en un pseudo-elemento fijo, así no se repinta al hacer scroll. */
 .page::before {
   content: "";
@@ -158,10 +158,10 @@ button {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(60rem 40rem at 85% -10%, rgba(167, 139, 250, 0.16), transparent 60%),
-    radial-gradient(50rem 35rem at -10% 30%, rgba(34, 211, 238, 0.12), transparent 60%),
-    linear-gradient(rgba(34, 211, 238, 0.05) 1px, transparent 1px) 0 0 / 48px 48px,
-    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px) 0 0 / 48px 48px,
+    radial-gradient(55rem 38rem at 90% -10%, rgba(255, 107, 154, 0.16), transparent 60%),
+    radial-gradient(45rem 32rem at -10% 40%, rgba(255, 181, 71, 0.10), transparent 60%),
+    radial-gradient(40rem 30rem at 50% 110%, rgba(184, 243, 92, 0.06), transparent 60%),
+    radial-gradient(circle, rgba(245, 238, 250, 0.09) 1px, transparent 1.5px) 0 0 / 28px 28px,
     var(--color-bg);
 }
 
@@ -296,11 +296,11 @@ strong {
 .btn--primary {
   color: var(--color-on-primary);
   background: var(--gradient-brand);
-  box-shadow: 0 8px 24px -8px rgba(34, 211, 238, 0.6);
+  box-shadow: 0 8px 24px -8px rgba(255, 107, 154, 0.6);
 }
 
 .btn--primary:hover {
-  box-shadow: 0 14px 32px -8px rgba(34, 211, 238, 0.75);
+  box-shadow: 0 14px 32px -8px rgba(255, 107, 154, 0.75);
 }
 
 .btn--ghost {
@@ -311,7 +311,7 @@ strong {
 }
 
 .btn--ghost:hover {
-  background: rgba(34, 211, 238, 0.1);
+  background: rgba(255, 107, 154, 0.1);
 }
 
 .btn--outline {
@@ -333,7 +333,7 @@ strong {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(11, 16, 32, 0.72);
+  background: rgba(13, 10, 20, 0.72);
   border-bottom: 1px solid transparent;
   backdrop-filter: blur(14px) saturate(140%);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
@@ -341,7 +341,7 @@ strong {
 }
 
 .header--scrolled {
-  background: rgba(11, 16, 32, 0.92);
+  background: rgba(13, 10, 20, 0.92);
   border-bottom-color: var(--color-border);
 }
 
@@ -371,7 +371,7 @@ strong {
   color: var(--color-on-primary);
   background: var(--gradient-brand);
   border-radius: 0.75rem;
-  box-shadow: 0 0 20px rgba(34, 211, 238, 0.45);
+  box-shadow: 0 0 20px rgba(255, 107, 154, 0.45);
 }
 
 .header__name {
@@ -526,8 +526,8 @@ strong {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-accent);
-  background: rgba(52, 245, 197, 0.08);
-  border: 1px solid rgba(52, 245, 197, 0.3);
+  background: rgba(184, 243, 92, 0.08);
+  border: 1px solid rgba(184, 243, 92, 0.3);
   border-radius: var(--radius-pill);
   animation: fade-up var(--dur-slow) var(--ease-out) both;
 }
@@ -614,9 +614,10 @@ strong {
 
 .slider__caption {
   position: absolute;
+  z-index: 3;
   inset: auto 0 0 0;
   padding: var(--space-xl) var(--space-lg) var(--space-lg);
-  background: linear-gradient(to top, rgba(11, 16, 32, 0.95), rgba(11, 16, 32, 0.6) 55%, transparent);
+  background: linear-gradient(to top, rgba(13, 10, 20, 0.95), rgba(13, 10, 20, 0.6) 55%, transparent);
 }
 
 .slider__slide--active .slider__caption {
@@ -730,9 +731,11 @@ strong {
   color: var(--color-muted);
   border: 1px dashed var(--color-border-strong);
   border-radius: inherit;
-  background:
-    linear-gradient(rgba(34, 211, 238, 0.06) 1px, transparent 1px) 0 0 / 24px 24px,
-    linear-gradient(90deg, rgba(34, 211, 238, 0.06) 1px, transparent 1px) 0 0 / 24px 24px;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(255, 107, 154, 0.05) 0 2px,
+    transparent 2px 14px
+  );
 }
 
 /* Barrido de luz tipo "escáner" (solo transform) */
@@ -740,7 +743,7 @@ strong {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, transparent 30%, rgba(34, 211, 238, 0.1) 50%, transparent 70%);
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 107, 154, 0.1) 50%, transparent 70%);
   transform: translateX(-100%);
   animation: shimmer 3.2s ease-in-out infinite;
 }
@@ -760,7 +763,7 @@ strong {
   padding: 0.2rem 0.75rem;
   font-size: var(--fs-sm);
   font-weight: 700;
-  background: rgba(11, 16, 32, 0.7);
+  background: rgba(13, 10, 20, 0.7);
   border-radius: var(--radius-pill);
 }
 
@@ -967,8 +970,8 @@ strong {
 .timeline__list li {
   padding: 0.3rem 0.85rem;
   font-size: var(--fs-sm);
-  background: rgba(167, 139, 250, 0.1);
-  border: 1px solid rgba(167, 139, 250, 0.35);
+  background: rgba(255, 181, 71, 0.1);
+  border: 1px solid rgba(255, 181, 71, 0.35);
   border-radius: var(--radius-pill);
 }
 
@@ -1028,7 +1031,7 @@ strong {
   height: 3rem;
   font-size: 1.25rem;
   color: var(--color-primary);
-  background: rgba(34, 211, 238, 0.1);
+  background: rgba(255, 107, 154, 0.1);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-sm);
   transition: transform var(--dur-base) var(--ease-out);
@@ -1055,14 +1058,14 @@ strong {
   padding: 0.45rem 0.95rem;
   font-weight: 700;
   font-size: var(--fs-sm);
-  background: rgba(11, 16, 32, 0.6);
+  background: rgba(13, 10, 20, 0.6);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-pill);
   transition: transform var(--dur-fast) var(--ease-out), border-color var(--dur-fast), background-color var(--dur-fast);
 }
 
 .chip:hover {
-  background: rgba(34, 211, 238, 0.1);
+  background: rgba(255, 107, 154, 0.1);
   border-color: var(--color-primary);
   transform: translateY(-2px);
 }
@@ -1140,7 +1143,7 @@ strong {
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--color-accent);
-  background: rgba(52, 245, 197, 0.08);
+  background: rgba(184, 243, 92, 0.08);
   border-radius: var(--radius-pill);
 }
 
@@ -1298,7 +1301,7 @@ strong {
 .footer {
   margin-top: var(--space-xl);
   padding-block: var(--space-lg);
-  background: rgba(11, 16, 32, 0.9);
+  background: rgba(13, 10, 20, 0.9);
   border-top: 1px solid var(--color-border);
 }
 
@@ -1415,7 +1418,7 @@ strong {
     right: 0;
     display: none;
     padding: var(--space-md) 1.25rem var(--space-lg);
-    background: rgba(11, 16, 32, 0.98);
+    background: rgba(13, 10, 20, 0.98);
     border-bottom: 1px solid var(--color-border);
   }
 
@@ -1442,7 +1445,7 @@ strong {
 
   .nav__link:hover,
   .nav__link--active {
-    background: rgba(34, 211, 238, 0.08);
+    background: rgba(255, 107, 154, 0.08);
   }
 
   .nav__link--cta {

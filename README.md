@@ -24,7 +24,7 @@ Repositorio: [github.com/AndySanchez2004/portafolio-profesional-andysanchez](htt
 - Animaciones ligeras (solo `transform` y `opacity`) que no hacen lenta la página
 - Año dinámico en el pie de página con JavaScript
 - Espacios reservados para imágenes con proporciones **21:9** (slider), **16:9**, **4:3**, **1:1** y **9:16** (videos tipo TikTok)
-- Paleta de colores creada con [Coolors](https://coolors.co/0b1020-131b33-22d3ee-a78bfa-34f5c5-e8eef9)
+- Paleta de colores creada con [Coolors](https://coolors.co/0d0a14-181226-ff6b9a-ffb547-b8f35c-f5eefa)
 
 ## 📁 Estructura
 
